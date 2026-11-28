@@ -45,3 +45,10 @@ npm test
 ```
 
 Document any write capability, rollback path and approval requirement in the pull request.
+
+## Lokale controles vóór een pull request
+
+- Draai vanuit de repo `bash scripts/check-local` voordat je een pull request opent of bijwerkt. Gebruik de toolversies en het lockbestand van dit project.
+- Gebruik de gedeelde lokale tooling en caches voor dependencies en browsers. Gebruik bij databasetests fictieve fixtures in de bestaande lokale testinfrastructuur.
+- Vermeld de geteste commit, commando’s en uitslag in de PR. Los een mislukte of geblokkeerde controle op of draag het werk over voor lokale verificatie voordat je de PR opent of bijwerkt.
+- Laat de vereiste GitHub-checks draaien op de PR.
