@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+git diff --check
+python3 .github/scripts/check-secrets.py
+python3 scripts/validate_skills.py
+(cd mcp-server && npm run build && npm test)
